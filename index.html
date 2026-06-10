@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surinder Kumar - Full Stack Developer</title>
+    <meta name="description"
+        content="Portfolio of Surinder Kumar, a Full Stack Developer with 4.5+ years of experience specializing in scalable web applications, PHP, Laravel, Node.js, and modern front-end technologies.">
+    <meta name="keywords"
+        content="Surinder Kumar, Full Stack Developer, Laravel Developer, PHP Developer, Web Developer, Mohali">
+    <meta name="author" content="Surinder Kumar">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- Google Fonts: Inter and Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="logo-text">&lt;Surinder/&gt;</span>
+            </a>
+
+            <div class="d-flex align-items-center gap-3">
+                <!-- Theme Toggle for Mobile -->
+                <button class="theme-toggle d-lg-none" id="theme-toggle-mobile" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-none d-lg-flex align-items-center gap-3">
+                    <button class="theme-toggle" id="theme-toggle-desktop" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a href="#contact" class="btn btn-primary rounded-pill px-4 btn-nav">Hire Me</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero d-flex align-items-center position-relative">
+        <!-- Background Elements -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+
+        <div class="container position-relative z-1">
+            <div class="row align-items-center min-vh-100 pt-5 mt-5">
+                <div class="col-lg-6 order-2 order-lg-1" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="hero-content">
+                        <span class="badge badge-primary mb-3">👋 Welcome to my portfolio</span>
+                        <h1 class="display-3 fw-bold mb-3 hero-title">
+                            Hi, I'm <span class="text-gradient">Surinder Kumar</span>
+                        </h1>
+                        <h2 class="h3 mb-4 text-muted hero-subtitle">
+                            Full Stack Developer
+                        </h2>
+                        <p class="lead mb-5 hero-description">
+                            Building scalable web applications and delivering exceptional digital experiences through
+                            modern full-stack development.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 mb-5">
+                            <a href="#contact"
+                                class="btn btn-primary rounded-pill px-4 py-3 btn-lg d-flex align-items-center gap-2">
+                                <i class="fas fa-paper-plane"></i> Contact Me
+                            </a>
+                            <a href="assets/img/surinder-resume.pdf"
+                                class="btn btn-outline-primary rounded-pill px-4 py-3 btn-lg d-flex align-items-center gap-2"
+                                download target="_blank">
+                                <i class="fas fa-download"></i> Download CV
+                            </a>
+                        </div>
+                        <div class="social-links d-flex gap-3">
+                            <a href="https://github.com/surinder-kumar" target="_blank" class="social-icon"
+                                aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com/in/surinder-kumar" target="_blank" class="social-icon"
+                                aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:surinderkumar85611@gmail.com" class="social-icon" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-1 order-lg-2 mb-5 mb-lg-0" data-aos="fade-left" data-aos-duration="1200">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-inner">
+                            <img src="https://ui-avatars.com/api/?name=Surinder+Kumar&size=512&background=0D8ABC&color=fff"
+                                alt="Surinder Kumar" class="img-fluid hero-img rounded-circle profile-blob">
+                        </div>
+
+                        <!-- Floating badges -->
+                        <div class="floating-badge badge-1 glass-panel">
+                            <i class="fab fa-laravel text-danger fs-3 mb-1"></i>
+                            <span class="d-block fw-bold">Laravel</span>
+                        </div>
+                        <div class="floating-badge badge-2 glass-panel">
+                            <i class="fab fa-js text-warning fs-3 mb-1"></i>
+                            <span class="d-block fw-bold">JavaScript</span>
+                        </div>
+                        <div class="floating-badge badge-3 glass-panel">
+                            <i class="fab fa-php text-primary fs-3 mb-1"></i>
+                            <span class="d-block fw-bold">PHP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="scroll-down">
+            <a href="#about" aria-label="Scroll down">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <span class="subtitle">Discover</span>
+                <h2>About Me</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="row align-items-center gx-5">
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                    <div class="about-image glass-panel p-3 rounded-4">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Working setup" class="img-fluid rounded-3 w-100">
+                        <div
+                            class="experience-badge bg-primary text-white p-4 rounded-3 text-center position-absolute shadow-lg">
+                            <span class="display-5 fw-bold d-block counter" data-target="4.5">0</span>
+                            <span class="text-uppercase small fw-semibold letter-spacing">Years<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="about-content ps-lg-4">
+                        <h3 class="mb-4 h2">Full Stack Developer based in <span class="text-gradient">Mohali,
+                                India</span></h3>
+                        <p class="text-muted mb-4 lead-text">
+                            I am a passionate Full Stack Developer with over 4.5 years of hands-on experience at
+                            Baseline IT Development. I specialize in building scalable, secure, and high-performance web
+                            applications tailored to meet complex business needs.
+                        </p>
+                        <p class="text-muted mb-4">
+                            My expertise spans both frontend and backend development, database design, API integration,
+                            deployment, and application maintenance. I thrive on solving complex technical challenges
+                            and architecting software solutions that are not just functional but also efficient,
+                            maintainable, and visually appealing.
+                        </p>
+
+                        <div class="about-info-list mt-4">
+                            <div class="row g-4">
+                                <div class="col-sm-6">
+                                    <div class="info-item d-flex align-items-center gap-3">
+                                        <div class="info-icon">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div>
+                                            <span class="text-muted d-block small">Name</span>
+                                            <span class="fw-semibold">Surinder Kumar</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="info-item d-flex align-items-center gap-3">
+                                        <div class="info-icon">
+                                            <i class="fas fa-envelope"></i>
+                                        </div>
+                                        <div>
+                                            <span class="text-muted d-block small">Email</span>
+                                            <span class="fw-semibold">surinderkumar85611@gmail.com</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="info-item d-flex align-items-center gap-3">
+                                        <div class="info-icon">
+                                            <i class="fas fa-map-marker-alt"></i>
+                                        </div>
+                                        <div>
+                                            <span class="text-muted d-block small">Location</span>
+                                            <span class="fw-semibold">Mohali, Punjab, India</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="info-item d-flex align-items-center gap-3">
+                                        <div class="info-icon">
+                                            <i class="fas fa-briefcase"></i>
+                                        </div>
+                                        <div>
+                                            <span class="text-muted d-block small">Availability</span>
+                                            <span class="fw-semibold text-success">Open to Offers</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding py-5 bg-alt">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <span class="subtitle">My Arsenal</span>
+                <h2>Technical Skills</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Frontend Skills -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-category glass-panel p-4 rounded-4 h-100">
+                        <h3 class="h4 mb-4 d-flex align-items-center gap-2">
+                            <i class="fas fa-laptop-code text-primary"></i> Frontend Development
+                        </h3>
+
+                        <div class="skill-items">
+                            <div class="skill-item mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="fw-semibold d-flex align-items-center gap-2"><i
+                                            class="fab fa-html5 text-danger"></i> HTML5 / CSS3</span>
+                                    <span class="text-primary">95%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 95%;"
+                                        aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="fw-semibold d-flex align-items-center gap-2"><i
+                                            class="fab fa-js text-warning"></i> JavaScript</span>
+                                    <span class="text-primary">85%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 85%;"
+                                        aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="fw-semibold d-flex align-items-center gap-2"><i
+                                            class="fab fa-bootstrap text-purple"></i> Bootstrap 5</span>
+                                    <span class="text-primary">90%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 90%;"
+                                        aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="fw-semibold d-flex align-items-center gap-2"><i
+                                            class="fas fa-mobile-alt text-info"></i> Responsive Design & jQuery</span>
+                                    <span class="text-primary">88%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 88%;"
+                                        aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Skills -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-category glass-panel p-4 rounded-4 h-100">
+                        <h3 class="h4 mb-4 d-flex align-items-center gap-2">
+                            <i class="fas fa-server text-primary"></i> Backend Development
+                        </h3>
+
+                        <div class="skill-items">
+                            <div class="skill-item mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="fw-semibold d-flex align-items-center gap-2"><i
+                                            class="fab fa-php text-indigo"></i> PHP</span>
+                                    <span class="text-primary">92%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 92%;"
+                                        aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="fw-semibold d-flex align-items-center gap-2"><i
+                                            class="fab fa-laravel text-danger"></i> Laravel</span>
+                                    <span class="text-primary">90%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 90%;"
+                                        aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="fw-semibold d-flex align-items-center gap-2"><i
+                                            class="fab fa-node-js text-success"></i> Node.js</span>
+                                    <span class="text-primary">75%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 75%;"
+                                        aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="fw-semibold d-flex align-items-center gap-2"><i
+                                            class="fas fa-cogs text-secondary"></i> RESTful APIs</span>
+                                    <span class="text-primary">85%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 85%;"
+                                        aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-category glass-panel p-4 rounded-4 h-100">
+                        <h3 class="h4 mb-4 d-flex align-items-center gap-2">
+                            <i class="fas fa-database text-primary"></i> Database Management
+                        </h3>
+
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <div class="db-card text-center p-4 rounded-3 border-hover transition-all h-100">
+                                    <div class="db-icon mb-3 mx-auto">
+                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                                            alt="MySQL" width="50" height="50" />
+                                    </div>
+                                    <h4 class="h5 mb-0">MySQL</h4>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="db-card text-center p-4 rounded-3 border-hover transition-all h-100">
+                                    <div class="db-icon mb-3 mx-auto">
+                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+                                            alt="PostgreSQL" width="50" height="50" />
+                                    </div>
+                                    <h4 class="h5 mb-0">PostgreSQL</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-category glass-panel p-4 rounded-4 h-100">
+                        <h3 class="h4 mb-4 d-flex align-items-center gap-2">
+                            <i class="fas fa-tools text-primary"></i> Tools & Platforms
+                        </h3>
+
+                        <div class="tools-grid">
+                            <div class="tool-badge"><i class="fab fa-git-alt text-orange"></i> Git</div>
+                            <div class="tool-badge"><i class="fab fa-github"></i> GitHub</div>
+                            <div class="tool-badge"><i class="fas fa-server text-info"></i> VPS Hosting</div>
+                            <div class="tool-badge"><i class="fas fa-cogs text-warning"></i> cPanel</div>
+                            <div class="tool-badge"><i class="fab fa-github text-muted"></i> GitHub Pages</div>
+                            <div class="tool-badge"><i class="fas fa-terminal text-success"></i> Command Line</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-padding py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <span class="subtitle">My Journey</span>
+                <h2>Professional Experience</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline">
+                    <!-- Experience 1 -->
+                    <div class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel p-4 rounded-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap">
+                                <h3 class="h4 mb-0 text-gradient">Full Stack Developer</h3>
+                                <span class="badge bg-primary rounded-pill px-3 py-2 mt-2 mt-sm-0"><i
+                                        class="far fa-calendar-alt me-1"></i> 2019 - Present (4.5+ Years)</span>
+                            </div>
+                            <h4 class="h5 text-muted mb-4"><i class="fas fa-building me-2"></i>Baseline IT Development,
+                                Mohali</h4>
+
+                            <ul class="timeline-list">
+                                <li><i class="fas fa-check-circle text-primary me-2"></i>Developed scalable web
+                                    applications using Laravel and PHP from scratch.</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i>Built interactive, responsive
+                                    frontend interfaces with HTML, CSS, JavaScript, and Bootstrap.</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i>Designed and created secure
+                                    REST APIs for cross-platform data exchange.</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i>Managed, optimized, and
+                                    designed complex MySQL and PostgreSQL databases.</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i>Integrated various third-party
+                                    APIs and secure payment gateways (Stripe, PayPal, etc).</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i>Deployed web applications on
+                                    VPS and managed servers via cPanel.</li>
+                                <li><i class="fas fa-check-circle text-primary me-2"></i>Maintained rigorous version
+                                    control using Git-based workflows and GitHub.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding py-5 bg-alt">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <span class="subtitle">Portfolio</span>
+                <h2>Featured Projects</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="row g-4 mt-2">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper position-relative overflow-hidden">
+                            <img src="assets/img/ssmc.png" alt="E-Commerce Platform"
+                                class="img-fluid w-100 project-img transition-all">
+                            <div class="project-overlay d-flex justify-content-center align-items-center gap-3">
+                                <a href="https://ssmosquitocontrol.com/" target="_blank"
+                                    class="btn btn-light rounded-circle shadow-lg btn-icon" title="Live Demo"><i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-light rounded-circle shadow-lg btn-icon" title="GitHub"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content p-4 glass-panel rounded-bottom-4 border-top-0">
+                            <h3 class="h4 mb-2">E-Commerce Platform</h3>
+                            <p class="text-muted mb-3">A fully-featured scalable e-commerce application with secure
+                                checkout, inventory management, and admin dashboard.</p>
+                            <div class="project-tech d-flex flex-wrap gap-2">
+                                <span class="badge bg-secondary">HTML</span>
+                                <span class="badge bg-secondary">CSS</span>
+                                <span class="badge bg-secondary">JavaScript</span>
+                                <span class="badge bg-secondary">Admin Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper position-relative overflow-hidden">
+                            <img src="assets/img/apc.png" alt="CRM Management System"
+                                class="img-fluid w-100 project-img transition-all">
+                            <div class="project-overlay d-flex justify-content-center align-items-center gap-3">
+                                <a href="https://apc-crm.com/" target="_blank"
+                                    class="btn btn-light rounded-circle shadow-lg btn-icon" title="Live Demo"><i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-light rounded-circle shadow-lg btn-icon" title="GitHub"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content p-4 glass-panel rounded-bottom-4 border-top-0">
+                            <h3 class="h4 mb-2">CRM Management System</h3>
+                            <p class="text-muted mb-3">A comprehensive CRM solution built for managing client
+                                interactions, leads, sales pipeline, and business analytics.</p>
+                            <div class="project-tech d-flex flex-wrap gap-2">
+                                <span class="badge bg-secondary">CodeIgniter</span>
+                                <span class="badge bg-secondary">MySQL</span>
+                                <span class="badge bg-secondary">VPS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper position-relative overflow-hidden">
+                            <img src="assets/img/nephotobooth.png" alt="Business Website"
+                                class="img-fluid w-100 project-img transition-all">
+                            <div class="project-overlay d-flex justify-content-center align-items-center gap-3">
+                                <a href="https://www.nephotobooth.com/" target="_blank"
+                                    class="btn btn-light rounded-circle shadow-lg btn-icon" title="Live Demo"><i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-light rounded-circle shadow-lg btn-icon" title="GitHub"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content p-4 glass-panel rounded-bottom-4 border-top-0">
+                            <h3 class="h4 mb-2">Business Website</h3>
+                            <p class="text-muted mb-3">A modern, fully responsive landing page and business presentation
+                                site optimized for conversions and performance.</p>
+                            <div class="project-tech d-flex flex-wrap gap-2">
+                                <span class="badge bg-secondary">HTML</span>
+                                <span class="badge bg-secondary">CSS</span>
+                                <span class="badge bg-secondary">JavaScript</span>
+                                <span class="badge bg-secondary">Admin Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-card rounded-4 overflow-hidden position-relative group">
+                        <div class="project-img-wrapper position-relative overflow-hidden">
+                            <img src="assets/img/power.png" alt="Custom Web Application"
+                                class="img-fluid w-100 project-img transition-all">
+                            <div class="project-overlay d-flex justify-content-center align-items-center gap-3">
+                                <a href="https://my-powerai.com.au/" target="_blank"
+                                    class="btn btn-light rounded-circle shadow-lg btn-icon" title="Live Demo"><i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-light rounded-circle shadow-lg btn-icon" title="GitHub"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content p-4 glass-panel rounded-bottom-4 border-top-0">
+                            <h3 class="h4 mb-2">Custom Web Application</h3>
+                            <p class="text-muted mb-3">A bespoke application tailored to specific business workflows,
+                                featuring complex data processing and reporting capabilities.</p>
+                            <div class="project-tech d-flex flex-wrap gap-2">
+                                <span class="badge bg-secondary">Laravel</span>
+                                <span class="badge bg-secondary">OpenAI</span>
+                                <span class="badge bg-secondary">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <span class="subtitle">What I Do</span>
+                <h2>My Services</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="service-card text-center p-4 rounded-4 glass-panel h-100 transition-all hover-transform">
+                        <div class="service-icon mb-4 mx-auto bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px; font-size: 2rem;">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3 class="h5 mb-3">Full Stack Dev</h3>
+                        <p class="text-muted small mb-0">End-to-end development of robust and scalable web applications.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="service-card text-center p-4 rounded-4 glass-panel h-100 transition-all hover-transform">
+                        <div class="service-icon mb-4 mx-auto bg-danger bg-opacity-10 text-danger rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px; font-size: 2rem;">
+                            <i class="fab fa-laravel"></i>
+                        </div>
+                        <h3 class="h5 mb-3">Laravel & PHP</h3>
+                        <p class="text-muted small mb-0">Custom backend solutions and API endpoints using modern
+                            frameworks.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="service-card text-center p-4 rounded-4 glass-panel h-100 transition-all hover-transform">
+                        <div class="service-icon mb-4 mx-auto bg-success bg-opacity-10 text-success rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px; font-size: 2rem;">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="h5 mb-3">Database Design</h3>
+                        <p class="text-muted small mb-0">Architecting efficient and secure MySQL and PostgreSQL
+                            databases.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div
+                        class="service-card text-center p-4 rounded-4 glass-panel h-100 transition-all hover-transform">
+                        <div class="service-icon mb-4 mx-auto bg-info bg-opacity-10 text-info rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px; font-size: 2rem;">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3 class="h5 mb-3">Deployment</h3>
+                        <p class="text-muted small mb-0">Server management, VPS deployment, and website performance
+                            optimization.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements-section py-5 bg-primary text-white position-relative overflow-hidden">
+        <div class="bg-shape shape-3"></div>
+        <div class="container position-relative z-1 py-4">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="achievement-item">
+                        <div class="achievement-icon mb-3 fs-1 text-white opacity-75">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h2 class="display-4 fw-bold mb-1"><span class="counter" data-target="4.5">0</span>+</h2>
+                        <p class="text-uppercase letter-spacing small mb-0">Years Experience</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="achievement-item">
+                        <div class="achievement-icon mb-3 fs-1 text-white opacity-75">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h2 class="display-4 fw-bold mb-1"><span class="counter" data-target="50">0</span>+</h2>
+                        <p class="text-uppercase letter-spacing small mb-0">Projects Completed</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="achievement-item">
+                        <div class="achievement-icon mb-3 fs-1 text-white opacity-75">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <h2 class="display-4 fw-bold mb-1"><span class="counter" data-target="20">0</span>+</h2>
+                        <p class="text-uppercase letter-spacing small mb-0">Happy Clients</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="achievement-item">
+                        <div class="achievement-icon mb-3 fs-1 text-white opacity-75">
+                            <i class="fas fa-check-double"></i>
+                        </div>
+                        <h2 class="display-4 fw-bold mb-1"><span class="counter" data-target="100">0</span>%</h2>
+                        <p class="text-uppercase letter-spacing small mb-0">Project Delivery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding py-5 bg-alt">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <span class="subtitle">Get In Touch</span>
+                <h2>Contact Me</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="row g-5 justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <div class="contact-info glass-panel p-5 rounded-4 h-100 text-center">
+                        <h3 class="h4 mb-4">Let's connect and build something awesome together!</h3>
+                        <p class="text-muted mb-5">I am available for freelance opportunities, full-time positions, and
+                            interesting projects. Feel free to reach out.</p>
+
+                        <div class="contact-methods d-flex flex-column align-items-center">
+                            <div class="d-flex align-items-center gap-4 mb-4 p-3 rounded-3 hover-bg transition-all w-100" style="max-width: 400px;">
+                                <div class="contact-icon bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center"
+                                    style="width: 60px; height: 60px; font-size: 1.5rem; flex-shrink: 0;">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="text-start">
+                                    <span class="d-block text-muted small text-uppercase letter-spacing">Email</span>
+                                    <a href="mailto:surinderkumar85611@gmail.com"
+                                        class="fw-semibold text-body text-decoration-none">surinderkumar85611@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-4 mb-4 p-3 rounded-3 hover-bg transition-all w-100" style="max-width: 400px;">
+                                <div class="contact-icon bg-success bg-opacity-10 text-success rounded-circle d-flex align-items-center justify-content-center"
+                                    style="width: 60px; height: 60px; font-size: 1.5rem; flex-shrink: 0;">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="text-start">
+                                    <span class="d-block text-muted small text-uppercase letter-spacing">Phone</span>
+                                    <a href="tel:+919888522266" class="fw-semibold text-body text-decoration-none">+91 9888522266</a>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-4 p-3 rounded-3 hover-bg transition-all w-100" style="max-width: 400px;">
+                                <div class="contact-icon bg-danger bg-opacity-10 text-danger rounded-circle d-flex align-items-center justify-content-center"
+                                    style="width: 60px; height: 60px; font-size: 1.5rem; flex-shrink: 0;">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="text-start">
+                                    <span class="d-block text-muted small text-uppercase letter-spacing">Location</span>
+                                    <span class="fw-semibold">Mohali, Punjab, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Placeholder -->
+            <div class="row mt-5" data-aos="fade-up">
+                <div class="col-12">
+                    <div class="map-container rounded-4 overflow-hidden glass-panel p-2 shadow-sm"
+                        style="height: 400px;">
+                        <!-- Using iframe for Google Maps (placeholder coordinates for Mohali) -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d109744.22709337571!2d76.61860269382218!3d30.732353119183404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fee906da6f81f%3A0x512998f16ce508d8!2sSahibzada%20Ajit%20Singh%20Nagar%2C%20Punjab!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                            width="100%" height="100%" style="border:0; border-radius: 12px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pt-5 pb-4 position-relative">
+        <div class="container">
+            <div class="row gy-4 mb-4">
+                <div class="col-lg-4 col-md-6 pe-lg-5">
+                    <a class="navbar-brand mb-4 d-inline-block" href="#home">
+                        <span class="logo-text fs-3">&lt;Surinder/&gt;</span>
+                    </a>
+                    <p class="text-muted mb-4">
+                        A passionate Full Stack Developer specializing in building modern web applications, REST APIs,
+                        and scalable databases.
+                    </p>
+                    <div class="social-links d-flex gap-3">
+                        <a href="https://github.com/surinder-kumar" target="_blank" class="social-icon bg-opacity-10"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/surinder-kumar" target="_blank"
+                            class="social-icon bg-opacity-10" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com/surinder-kumar" target="_blank" class="social-icon bg-opacity-10"
+                            aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="h5 mb-4 text-white">Quick Links</h4>
+                    <ul class="footer-links list-unstyled d-flex flex-column gap-2">
+                        <li><a href="#home" class="text-muted text-decoration-none hover-primary transition-all"><i
+                                    class="fas fa-chevron-right me-2 small"></i> Home</a></li>
+                        <li><a href="#about" class="text-muted text-decoration-none hover-primary transition-all"><i
+                                    class="fas fa-chevron-right me-2 small"></i> About</a></li>
+                        <li><a href="#skills" class="text-muted text-decoration-none hover-primary transition-all"><i
+                                    class="fas fa-chevron-right me-2 small"></i> Skills</a></li>
+                        <li><a href="#experience"
+                                class="text-muted text-decoration-none hover-primary transition-all"><i
+                                    class="fas fa-chevron-right me-2 small"></i> Experience</a></li>
+                        <li><a href="#projects" class="text-muted text-decoration-none hover-primary transition-all"><i
+                                    class="fas fa-chevron-right me-2 small"></i> Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-12">
+                    <h4 class="h5 mb-4 text-white">Contact Info</h4>
+                    <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                        <li class="d-flex align-items-center gap-3 text-muted">
+                            <i class="fas fa-map-marker-alt text-primary"></i> Mohali, Punjab, India
+                        </li>
+                        <li class="d-flex align-items-center gap-3 text-muted">
+                            <i class="fas fa-phone-alt text-primary"></i> +91 9888522266
+                        </li>
+                        <li class="d-flex align-items-center gap-3 text-muted">
+                            <i class="fas fa-envelope text-primary"></i>surinderkumar85611@gmail.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-top border-secondary border-opacity-25 pt-4 mt-4 text-center">
+                <p class="mb-0 text-muted">
+                    &copy; 2025 <span class="text-primary fw-semibold">Surinder Kumar</span>. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+
+        <!-- Back to top button -->
+        <a href="#home" class="back-to-top shadow-lg" id="backToTop" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </a>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
